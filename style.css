@@ -1,0 +1,23 @@
+.bg{
+   background-color: black; 
+   
+}
+.navbar-brand{
+  color: white;
+}
+.nav-link{
+    color: white;
+}
+.nav-link active{
+    color: white;
+}
+.nav-link diabled{
+    color: white;
+}
+.navbar-toggler-icon {
+    filter: invert(1); /* makes white → black */
+}
+
+.img{
+   height: 30px;
+}
